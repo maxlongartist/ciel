@@ -1,0 +1,53 @@
+name: Bug
+description: Reporte um comportamento incorreto
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar. Antes de abrir, confira se já não existe uma issue parecida.
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição do problema
+      description: O que está acontecendo e onde?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Execute ...
+        2. Use o comando ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamento esperado
+      description: O que deveria acontecer?
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      value: |
+        - SO:
+        - Python:
+        - Perfil (nuvem/local):
+        - Versão/commit do Ciel:
+      render: markdown
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs ou evidências
+      description: Saída de erro, prints, links. Não cole segredos.
+      render: shell
+    validations:
+      required: false

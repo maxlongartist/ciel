@@ -473,6 +473,7 @@ harness verifica cada uma por código.
 | Estrutura e arquivos | [estrutura.md](docs/estrutura.md) |
 | Decisões de arquitetura | [decisoes.md](docs/decisoes.md) |
 | Testes e cobertura | [TESTING.md](docs/TESTING.md) · [ROADMAP_TESTES.md](docs/ROADMAP_TESTES.md) |
+| Como contribuir | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Benchmark de casos de uso | [BENCHMARK.md](docs/BENCHMARK.md) |
 
 ---

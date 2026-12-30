@@ -1,0 +1,32 @@
+name: Sugestão de funcionalidade
+description: Proponha uma melhoria ou nova capacidade
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qual problema isso resolve?
+      description: Descreva a necessidade ou limitação atual.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: Como você imagina a solução?
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+    validations:
+      required: false
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional
+      description: Exemplos, referências, área afetada (CLI, TUI, server, tools...).
+    validations:
+      required: false
