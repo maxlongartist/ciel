@@ -5,7 +5,10 @@ Cobre todos os vetores que o _ssrf_guard deve bloquear e os casos
 legítimos que deve deixar passar.
 """
 
+import socket
+
 import pytest
+
 from tools._ssrf_guard import check_url
 
 
@@ -53,6 +56,13 @@ class TestBloqueados:
 # ── deve permitir ─────────────────────────────────────────────────────────────
 
 class TestPermitidos:
+    @pytest.fixture(autouse=True)
+    def _dns_publico(self, monkeypatch):
+        # DNS real deixou o CI instável (api.github.com já resolveu para 127.0.0.2).
+        monkeypatch.setattr(
+            socket, "gethostbyname_ex", lambda host: (host, [], ["8.8.8.8"])
+        )
+
     def test_dominio_publico_https(self):
         assert check_url("https://google.com") is None
 
